@@ -2,7 +2,7 @@ name: Merge Gate
 
 on:
   push:
-    branches: [main]
+    branches: [main, demo-0/bad-state]
   pull_request:
 
 permissions:
